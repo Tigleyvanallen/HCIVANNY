@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanny.dev — Portfolio & Performer Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Blurry Interactive Particle Background Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Soft Blurry Image Spotlight Glow Circle -->
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <header>
+        <a href="#about" class="logo nav-link">Vanny.dev</a>
+        <nav>
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#talents" class="nav-link">Talents</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#journey" class="nav-link">Journey</a></li>
+                <li><a href="#tetris-section" class="nav-link">Game</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Two-Column Horizontal Hero Section -->
+        <section id="about" class="hero-split">
+            <div class="hero-left">
+                <div class="profile-avatar-circle">
+                    <!-- Replace 'your-photo.jpg' with your actual image file -->
+                    <img src="Photos/2aede4f5-0b3f-4a64-a7e1-be7e3087d1a7.jpg" alt="Vanny Photo" id="profileImg">
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="status-badge">
+                    <span class="status-dot"></span> Open for Tech & Creative Collabs
+                </div>
+                <h1>Hi, I'm Vanny</h1>
+                <p>BSIT Student, Software Developer, and Multi-Disciplinary Performer bridging logical system architecture with artistic expression.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>20+</strong>
+                        <span>Repos Built</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>7+</strong>
+                        <span>Talents</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>100%</strong>
+                        <span>Dedication</span>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-primary nav-link">Explore Work</a>
+                    <a href="#contact" class="btn btn-secondary nav-link">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="tech-stack">
+            <h2 class="section-title">Core Technologies & Instruments</h2>
+            <div class="tech-grid">
+                <div class="tech-card">C# / .NET</div>
+                <div class="tech-card">Python & SQLite</div>
+                <div class="tech-card">Java Development</div>
+                <div class="tech-card">HTML / CSS / JS</div>
+                <div class="tech-card">Piano & Keyboard</div>
+                <div class="tech-card">Electric / Acoustic Guitar</div>
+                <div class="tech-card">Stage Dance & Performance</div>
+                <div class="tech-card">Cisco Packet Tracer</div>
+            </div>
+        </section>
+
+        <!-- Talents Section -->
+        <section id="talents">
+            <h2 class="section-title">Talent Skills & Artistry</h2>
+            <div class="talents-container">
+                <div class="talent-wrapper">
+                    <div class="talent-item">
+                        <span class="talent-name">Dancing</span> 
+                        <span class="talent-category">Performance</span>
+                    </div>
+                    <div class="talent-info-dropdown">
+                        Dance is the hidden language of the soul—precision choreography and rhythmic fluidity built from rigorous training.
+                    </div>
+                </div>
+
+                <div class="talent-wrapper">
+                    <div class="talent-item">
+                        <span class="talent-name">Singing & Rapping</span> 
+                        <span class="talent-category">Vocal Arts</span>
+                    </div>
+                    <div class="talent-info-dropdown">
+                        Mastering pitch control, emotional resonance, and rapid-fire rhythm delivery over dynamic instrumental beats.
+                    </div>
+                </div>
+
+                <div class="talent-wrapper">
+                    <div class="talent-item">
+                        <span class="talent-name">Electric & Acoustic Guitar</span> 
+                        <span class="talent-category">Instrumental</span>
+                    </div>
+                    <div class="talent-info-dropdown">
+                        Fluent in fingerpicking patterns, chord inversions, and multi-effects processor tonal shaping (Cuvave / Squier).
+                    </div>
+                </div>
+
+                <div class="talent-wrapper">
+                    <div class="talent-item">
+                        <span class="talent-name">Bass Guitar</span> 
+                        <span class="talent-category">Instrumental</span>
+                    </div>
+                    <div class="talent-info-dropdown">
+                        Locking in the low-end groove to drive the heartbeat of rhythm sections with precision timing.
+                    </div>
+                </div>
+
+                <div class="talent-wrapper">
+                    <div class="talent-item">
+                        <span class="talent-name">Piano</span> 
+                        <span class="talent-category">Instrumental</span>
+                    </div>
+                    <div class="talent-info-dropdown">
+                        Translating harmonic theory and melodic storytelling onto 88 keys with dynamic expression.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section (White Theme) -->
+        <section id="projects" class="theme-trigger-white">
+            <h2 class="section-title">Featured Projects & Highlights</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Church Christian Fellowship & Ministry</h3>
+                        <span class="project-tag">Faith & Community</span>
+                    </div>
+                    <p>Actively engaged in Christian church fellowship, worship service collaboration, and building a strong, faith-driven spiritual community.</p>
+                    <a href="#projects" class="project-link">Learn More &rarr;</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Dance Choreography & Stage Production</h3>
+                        <span class="project-tag">Performance Arts</span>
+                    </div>
+                    <p>Designed original choreography routines, led classmate teams to championship titles, and trained rigorous stage presence and sync.</p>
+                    <a href="#projects" class="project-link">View Highlights &rarr;</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Acoustic & Electronic Audio Looper</h3>
+                        <span class="project-tag">Music / Hardware Tech</span>
+                    </div>
+                    <p>Configured digital multi-effects signal paths and rhythm loops tailored for live guitar, piano, and vocal tracking sessions.</p>
+                    <a href="#projects" class="project-link">Explore Setup &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey & Milestones Section (White) -->
+        <section id="journey">
+            <h2 class="section-title">Journey & Milestones</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <span class="timeline-date">2026 — Present</span>
+                    <h3>BSIT Degree & System Design</h3>
+                    <p>Building advanced database solutions, web applications, and refining software engineering methodologies in Cebu City.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Spiritual Life</span>
+                    <h3>Christian Fellowship & Worship</h3>
+                    <p>Deepening faith through local church ministry, participating in Christian fellowship, and building meaningful spiritual connections.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Creative Ventures</span>
+                    <h3>Audition & Musical Preparation</h3>
+                    <p>Preparing professional online audition portfolios for major entertainment agencies while refining instrumental covers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mini Tetris Game Section (White) -->
+        <section id="tetris-section">
+            <h2 class="section-title">Mini Tetris Arcade</h2>
+            <div class="tetris-arcade-wrapper">
+                
+                <!-- Left Arcade Panel: Stats & Controls -->
+                <div class="arcade-side-panel left-panel">
+                    <div class="panel-box">
+                        <h3>Stats Hub</h3>
+                        <div class="stat-row"><span>Score:</span> <strong id="tetrisScore">0</strong></div>
+                        <div class="stat-row"><span>Lines:</span> <strong id="tetrisLines">0</strong></div>
+                        <div class="stat-row"><span>Status:</span> <strong id="gameStatusLabel" style="color: #22c55e;">Ready</strong></div>
+                    </div>
+                    <div class="panel-box">
+                        <h3>Key Mappings</h3>
+                        <p>&larr; / &rarr; : Move</p>
+                        <p>&uarr; : Rotate</p>
+                        <p>&darr; : Soft Drop</p>
+                    </div>
+                </div>
+
+                <!-- Center Board -->
+                <div class="tetris-center-board">
+                    <canvas id="tetris" width="350" height="630"></canvas>
+                </div>
+
+                <!-- Right Arcade Panel: Powers & Action Buttons -->
+                <div class="arcade-side-panel right-panel">
+                    <div class="panel-box">
+                        <h3>Special Moves</h3>
+                        <p><strong>Spacebar:</strong> Instant Hard Drop Tower Stack</p>
+                        <p><strong>Z Key:</strong> 1x Block Form Modifier (Morph)</p>
+                    </div>
+                    <div class="panel-box action-box">
+                        <button id="tetrisStartBtn" class="btn btn-primary arcade-btn">Start Game</button>
+                        <button id="tetrisPauseBtn" class="btn btn-secondary arcade-btn" style="display: none;">Pause Game</button>
+                        <button id="tetrisExitBtn" class="btn btn-secondary arcade-btn" style="display: none;">Exit Game</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section (Bottom - Black Theme) -->
+        <section id="contact" class="theme-trigger-black">
+            <h2 class="section-title">GET IN TOUCH</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" required placeholder="Your message..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+
+            <!-- Centered Social Icons Navbar Below Contact Form -->
+            <nav class="social-nav">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/minjuuugaaa" target="_blank" class="social-icon-btn" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <!-- Threads -->
+                <a href="https://threads.net" target="_blank" class="social-icon-btn" aria-label="Threads">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10.75c-.32 4.07-3.15 6.75-7.1 6.75-4.13 0-7.1-3.03-7.1-7.13 0-4.1 2.97-7.13 7.1-7.13 2.12 0 3.96.82 5.23 2.21"></path><path d="M15.5 10.75a3.5 3.5 0 1 1-3.5-3.5 3.5 3.5 0 0 1 3.5 3.5z"></path><path d="M15.5 14.25c0 1.95 1.5 3.25 3.5 3.25 1.5 0 2.75-.85 2.75-2.25 0-1.2-.9-2-2.25-2h-1"></path></svg>
+                </a>
+                <!-- Discord -->
+                <a href="https://discord.gg/YpedeJm2D" target="_blank" class="social-icon-btn" aria-label="Discord">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 5.5a16.5 16.5 0 0 0-4.15-1.28M6 5.5a16.5 16.5 0 0 1 4.15-1.28"></path><path d="M9 13.5h.01M15 13.5h.01"></path><path d="M7.5 18c2 1.5 5 1.5 9 0"></path><path d="M18.36 5.64a18.33 18.33 0 0 0-3.64-1.12M5.64 5.64a18.33 18.33 0 0 1 3.64-1.12"></path><path d="M19.5 9.5a13.5 13.5 0 0 0-3.5-7.5M4.5 9.5a13.5 13.5 0 0 1 3.5-7.5"></path></svg>
+                </a>
+                <!-- Messenger -->
+                <a href="https://messenger.com" target="_blank" class="social-icon-btn" aria-label="Messenger">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path><path d="m8 14 3.5-3.5 2 2L17 10l-4.5 4.5-2-2L8 14z"></path></svg>
+                </a>
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@minjuggaaaa?_r=1&_d=secCgYIASAHKAESPgo8rqY7I0pbDN%2BWcATT3FNPDDhQZAkZcFZnxixQNs6mXilqoSUQ2cU%2BGvVdQaL6DIOz8q%2FWCvLQJJypkEI5GgA%3D&_svg=1&checksum=9c9a6ab6a74d8e6711bb79ea4385861021b510eed5630fd526d3cd93b531b923&item_author_type=1&panel_source_v2=share_panel&reflow_sign_scene=7&rgssign=8.1.-E5QpbrDIv9vI24AVY1EPQ&sec_uid=MS4wLjABAAAAUKLvs3Rnn547IbBELofhBBxIXjCtHKlv2nAcPkuCckPq4C4jp7Wq_BT2p5wiFE57&sec_user_id=MS4wLjABAAAAUKLvs3Rnn547IbBELofhBBxIXjCtHKlv2nAcPkuCckPq4C4jp7Wq_BT2p5wiFE57&share_app_id=1180&share_author_id=7445943602427970566&share_enter_from=personal_homepage&share_link_id=E46FCEE9-7B20-47D5-BEB3-476D81AA070C&share_region=PH&share_scene=1&sharer_language=en&social_share_type=5&source=h5_t&timestamp=1793170542&tt_from=copy&u_code=ehhge1a9cam24k&ug_btm=b8727%2Cb0&user_id=7445943602427970566" target="_blank" class="social-icon-btn" aria-label="TikTok">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+                </a>
+            </nav>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vanny.dev. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
